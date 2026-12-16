@@ -1,16 +1,34 @@
-## Hi there 👋
+👋 Hi, I'm Hytham Rassam
 
-<!--
-**hythmrsam050-ctrl/hythmrsam050-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 UI Designer | 💻 Front-End Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner UI Designer and Front-End Developer passionate about designing beautiful user interfaces and building simple, responsive websites.
+
+🚀 My Skills & Technologies
+
+- 🎨 Figma: UI/UX Design and Website Prototyping.
+- 🌐 HTML5: Building website structures.
+- 🎨 CSS3: Styling and designing responsive web pages.
+
+💡 What I'm Working On
+
+- Improving my UI/UX design skills using Figma.
+- Learning and developing websites using HTML and CSS.
+- Creating creative and user-friendly website designs.
+- Building practical projects to improve my programming skills.
+
+🎯 My Goals
+
+To become a professional UI/UX Designer and Front-End Developer by continuously learning, practicing, and building creative projects.
+
+📫 Connect With Me
+
+- GitHub: "@hythmrsam050-ctrl" (https://github.com/hythmrsam050-ctrl)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+Keep Learning, Keep Building, Keep Creating.
